@@ -1,0 +1,25 @@
+Title:
+PRD-Spec-BPMN Conformance Skill Requirement
+
+1. Purpose
+
+The PRD-Spec-BPMN Conformance Skill shall validate that business intent is preserved across PRD, spec.md, and BPMN artifacts. The skill shall operate as a gated multi-stage workflow where each stage produces visible results, records evidence, and proceeds only when conformance criteria and approval rules are satisfied.
+
+2. Scope
+
+In scope:
+- Read PRD and spec.md
+- Validate PRD-to-spec requirement coverage
+- Assign confidence score
+- Block or request clarification when required
+- Extract expected BPMN traces from approved spec
+- Generate expected-traces.json
+- Invoke deterministic Java BPMN parser
+- Validate BPMN structure, nodes, gateways, edges, and paths
+- Produce conformance report and evidence
+
+Out of scope:
+- Direct production deployment
+- Runtime workflow execution
+- Modifying PRD/spec/BPMN without explicit approval
+- Replacing human approval gates
